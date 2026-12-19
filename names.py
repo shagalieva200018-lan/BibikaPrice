@@ -1,0 +1,46 @@
+# Названия для формы. В таблицу модели попадут оригинальные значения.
+names = {
+    'diesel': 'Дизель',
+    'electric': 'Электричество',
+    'flex-fuel (premium unleaded recommended/E85)': 'Бензин (желательно премиум) / E85',
+    'flex-fuel (premium unleaded required/E85)': 'Бензин премиум / E85',
+    'flex-fuel (unleaded/E85)': 'Бензин / E85',
+    'flex-fuel (unleaded/natural gas)': 'Бензин / природный газ',
+    'natural gas': 'Природный газ',
+    'premium unleaded (recommended)': 'Бензин (желательно премиум)',
+    'premium unleaded (required)': 'Бензин премиум',
+    'regular unleaded': 'Обычный бензин',
+    'AUTOMATED_MANUAL': 'Роботизированная',
+    'AUTOMATIC': 'Автоматическая',
+    'DIRECT_DRIVE': 'Прямая передача',
+    'MANUAL': 'Механическая',
+    'UNKNOWN': 'Неизвестно',
+    'all wheel drive': 'Полный (AWD)',
+    'four wheel drive': 'Полный (4WD)',
+    'front wheel drive': 'Передний',
+    'rear wheel drive': 'Задний',
+    'Compact': 'Компактный',
+    'Large': 'Большой',
+    'Midsize': 'Средний',
+    '2dr Hatchback': 'Хэтчбек, 2 двери',
+    '4dr Hatchback': 'Хэтчбек, 4 двери',
+    '2dr SUV': 'Внедорожник, 2 двери',
+    '4dr SUV': 'Внедорожник, 4 двери',
+    'Cargo Minivan': 'Грузовой минивэн',
+    'Cargo Van': 'Грузовой фургон',
+    'Convertible': 'Кабриолет',
+    'Convertible SUV': 'Открытый внедорожник',
+    'Coupe': 'Купе',
+    'Crew Cab Pickup': 'Пикап с двойной кабиной',
+    'Extended Cab Pickup': 'Пикап с удлинённой кабиной',
+    'Passenger Minivan': 'Пассажирский минивэн',
+    'Passenger Van': 'Микроавтобус',
+    'Regular Cab Pickup': 'Пикап с одинарной кабиной',
+    'Sedan': 'Седан',
+    'Wagon': 'Универсал',
+}
+
+def russian(value):
+    if isinstance(value, float):
+        return str(int(value))
+    return names.get(value, str(value))

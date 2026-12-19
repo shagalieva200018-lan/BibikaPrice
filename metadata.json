@@ -1,0 +1,174 @@
+{
+  "seed": 42,
+  "python": "3.12.16",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "shap": "0.54.1",
+    "joblib": "1.6.0",
+    "ipywidgets": "8.1.9"
+  },
+  "source": "https://www.kaggle.com/datasets/CooperUnion/cardataset",
+  "sha256": "26e39d3e902246d01a93ae390f51129a288079aefad2cb3292751a262ffd62d8",
+  "target": "MSRP, USD",
+  "features": [
+    "Year",
+    "Engine HP",
+    "Engine Cylinders",
+    "Number of Doors",
+    "Engine Fuel Type",
+    "Transmission Type",
+    "Driven_Wheels",
+    "Vehicle Size",
+    "Vehicle Style",
+    "Make"
+  ],
+  "labels": {
+    "Year": "Модельный год",
+    "Engine HP": "Мощность, л. с.",
+    "Engine Cylinders": "Цилиндры",
+    "Number of Doors": "Двери",
+    "Engine Fuel Type": "Топливо",
+    "Transmission Type": "Коробка передач",
+    "Driven_Wheels": "Привод",
+    "Vehicle Size": "Размер",
+    "Vehicle Style": "Кузов",
+    "Make": "Марка"
+  },
+  "limits": {
+    "Year": [
+      1990,
+      2017
+    ],
+    "Engine HP": [
+      55,
+      1001
+    ]
+  },
+  "choices": {
+    "Engine Cylinders": [
+      0.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      8.0,
+      10.0,
+      12.0,
+      16.0
+    ],
+    "Number of Doors": [
+      2.0,
+      3.0,
+      4.0
+    ],
+    "Engine Fuel Type": [
+      "diesel",
+      "electric",
+      "flex-fuel (premium unleaded recommended/E85)",
+      "flex-fuel (premium unleaded required/E85)",
+      "flex-fuel (unleaded/E85)",
+      "flex-fuel (unleaded/natural gas)",
+      "natural gas",
+      "premium unleaded (recommended)",
+      "premium unleaded (required)",
+      "regular unleaded"
+    ],
+    "Transmission Type": [
+      "AUTOMATED_MANUAL",
+      "AUTOMATIC",
+      "DIRECT_DRIVE",
+      "MANUAL",
+      "UNKNOWN"
+    ],
+    "Driven_Wheels": [
+      "all wheel drive",
+      "four wheel drive",
+      "front wheel drive",
+      "rear wheel drive"
+    ],
+    "Vehicle Size": [
+      "Compact",
+      "Large",
+      "Midsize"
+    ],
+    "Vehicle Style": [
+      "2dr Hatchback",
+      "2dr SUV",
+      "4dr Hatchback",
+      "4dr SUV",
+      "Cargo Minivan",
+      "Cargo Van",
+      "Convertible",
+      "Convertible SUV",
+      "Coupe",
+      "Crew Cab Pickup",
+      "Extended Cab Pickup",
+      "Passenger Minivan",
+      "Passenger Van",
+      "Regular Cab Pickup",
+      "Sedan",
+      "Wagon"
+    ],
+    "Make": [
+      "Acura",
+      "Alfa Romeo",
+      "Aston Martin",
+      "Audi",
+      "BMW",
+      "Bentley",
+      "Bugatti",
+      "Buick",
+      "Cadillac",
+      "Chevrolet",
+      "Chrysler",
+      "Dodge",
+      "FIAT",
+      "Ferrari",
+      "Ford",
+      "GMC",
+      "Genesis",
+      "HUMMER",
+      "Honda",
+      "Hyundai",
+      "Infiniti",
+      "Kia",
+      "Lamborghini",
+      "Land Rover",
+      "Lexus",
+      "Lincoln",
+      "Lotus",
+      "Maserati",
+      "Maybach",
+      "Mazda",
+      "McLaren",
+      "Mercedes-Benz",
+      "Mitsubishi",
+      "Nissan",
+      "Oldsmobile",
+      "Plymouth",
+      "Pontiac",
+      "Porsche",
+      "Rolls-Royce",
+      "Saab",
+      "Scion",
+      "Spyker",
+      "Subaru",
+      "Suzuki",
+      "Tesla",
+      "Toyota",
+      "Volkswagen",
+      "Volvo"
+    ]
+  },
+  "model": "Лес с маркой",
+  "test": {
+    "MAE": 3291.3537632351013,
+    "RMSE": 10123.399010855806,
+    "R²": 0.9602517357803491
+  }
+}
